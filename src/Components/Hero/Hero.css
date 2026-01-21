@@ -1,0 +1,116 @@
+.hero{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    gap: 50px;
+    background: #F5F7FA;
+    height: calc(100vh - 70px);
+    transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.hero .hero-banner img{
+    width: 350px;
+}
+.hero.slide-in {
+    animation: slideInRight 0.8s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+}
+
+@keyframes slideInRight {
+    from {
+        transform: translateX(100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+.hero.slide-out {
+    animation: slideOutLeft 0.8s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+}
+
+@keyframes slideOutLeft {
+    from {
+        transform: translateX(0);
+        opacity: 1;
+    }
+    to {
+        transform: translateX(-100%); /* Left ki taraf move karegi */
+        opacity: 0; /* Dherese ghaib hogi */
+    }
+}
+.hero .hero-text{
+    max-width: 550px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    align-items: flex-start;
+}
+.hero .hero-text h1.title{
+    font-size: 55px;
+    line-height: 1.2;
+    font-weight: semi-bold;
+}
+.hero .hero-text h1.title span{
+    color: #4caf4c;
+}
+.hero .hero-text h3.subtitle{
+    font-size: 14px;
+    color: #717171;
+    font-weight: normal;
+}
+.hero .hero-text button{
+    padding: 10px 25px;
+    border-radius: 5px;
+    font-size: 12px;
+    color: #fff;
+    background: #4caf4c;
+}
+
+@media(max-width:768px){
+    .hero{
+        height: 60vh;
+    }
+    .hero .hero-banner img{
+        width: 250px;
+    }
+    .hero .hero-text{
+        max-width: 500px;
+    }
+    .hero .hero-text h1.title{
+        font-size: 32px;
+    }
+    .hero .hero-text h3.subtitle{
+        font-size: 13px;
+    }
+    .hero .hero-text button{
+        padding: 8px 20px;
+        border-radius: 5px;
+        font-size: 11px;
+    }
+}
+
+@media (max-width:449px) {
+    .hero{
+        flex-direction: column-reverse;
+        height: 90vh;
+        gap: 10px;
+        justify-content: center;
+        text-align: center;
+    }
+    .hero .hero-banner img{
+        width: 200px;
+    }
+    .hero .hero-text button{
+        margin: 10px auto;
+    }
+    .hero .hero-text h1.title{
+        font-size: 27px;
+    }
+    .clients .multi-clients {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 40px;
+        padding: 10px 0;
+    }
+}

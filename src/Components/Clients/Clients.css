@@ -1,0 +1,24 @@
+.clients .title{
+    margin: 50px;
+    text-align: center;
+}
+.clients .title h3{
+    color: gray;
+    font-size: 15px;
+    margin-top: 5px;
+    font-weight: normal;
+}
+.clients .multi-clients{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 0;
+}
+.clients .multi-clients .client img{
+    width: 50px;
+    transition: all 0.5s;
+    cursor: pointer;
+}
+.clients .multi-clients .client img:hover{
+    transform: scale(1.2);
+}

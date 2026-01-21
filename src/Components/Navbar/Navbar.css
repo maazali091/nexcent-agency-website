@@ -1,0 +1,100 @@
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 70px;
+}
+nav ul{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    list-style: none;
+}
+nav .logo img{
+    width: 150px;
+}
+nav ul li a{
+    font-size: 16px;
+    padding: 5px 10px;
+    color: #000;
+}
+nav button{
+    font-size: 16px;
+    margin-left: 15px;
+    padding: 10px 15px;
+    background: #4caf4c;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    border-radius: 5px;
+}
+nav .right{
+    display: flex;
+}
+nav ul li button img{
+    width: 15px;
+}
+nav .bars,nav .close{
+    display: none;
+}
+
+@media(max-width:768px){
+    nav{
+        position: sticky !important;
+        z-index: 100;
+        top: 0;
+    }
+        
+    nav .bars,nav .close{
+        display: block;
+    }
+    nav ul{
+        position: absolute;
+        top: 0px;
+        right: -300px;
+        display: flex;
+        flex-direction: column;
+        width: 300px;
+        background: #4caf4c;
+        min-height: 100vh;
+        z-index: 99;
+        padding: 30px 20px;
+        align-items: flex-start;
+        transition: all 0.5s;
+    }
+        
+    nav button{
+        font-size: 14px;
+        margin-left: 15px;
+        padding: 10px 15px;
+    }
+    nav ul.open{
+        right: 0;
+    }
+    nav .right{
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+    nav ul img{
+        width: 30px;
+    }
+    nav ul li{
+        padding: 15px 0;
+    }
+    nav ul li a{
+        font-size: 24px;
+        color: #fff;
+    }
+}
+@media(max-width:449px){
+    nav button{
+        display: none;
+    }
+    nav ul{
+        right: -200px;
+        width: 200px;
+    }
+}

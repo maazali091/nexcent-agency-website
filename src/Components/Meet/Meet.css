@@ -1,0 +1,132 @@
+.meet{
+    padding-top: 50px;
+    padding-bottom: 50px;
+    background: #F5F7FA;
+    margin: 30px 0;
+    display: flex;
+    gap: 50px;
+    justify-content: space-between;
+    align-items: center;
+}
+.meet .meet-banner img{
+    width: 320px;
+}
+.meet .meet-about p{
+    font-size: 16px;
+    color: #515151;
+    line-height: 1.2;
+    /* max-width: 700px; */
+}
+.meet .meet-about .user{
+    margin: 15px 0;
+}
+.meet .meet-about .user h3{
+    color: #4CAF4F;
+    margin-bottom: 5px;
+}
+.meet .meet-about .user span{
+    color: #89939E;
+    font-size: 14px;
+}
+.meet .meet-about .all-customers{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 30px 0;
+}
+.meet .meet-about .all-customers .box button{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    color: #4CAF4F;
+    font-size: 18px;
+    padding-right: 5px ;
+    cursor: pointer;
+    transition: all 0.5s;
+}
+.meet .meet-about .all-customers .box button:hover{
+    transform: scale(1.1);
+    gap: 15px;
+}
+.meet .meet-about .all-customers .box button img{
+    width: 20px;
+    transition: all 0.5s;
+}
+.meet .meet-about .all-customers .box img{
+    cursor: pointer;
+    width: 40px;
+    transition: all 0.5s;
+}
+.meet .meet-about .all-customers .box img:hover{
+    transform: scale(1.2);
+}
+
+@media(max-width:1024px){    
+    .meet .meet-about p{
+        font-size: 14px;
+    }
+    .meet .meet-about .all-customers .box img{
+        width: 36px;
+    }
+}
+
+@media(max-width:768px){
+    .meet{
+        gap: 30px;
+    }
+    .meet .meet-banner img{
+        width: 270px;
+    }
+    .meet .meet-about p{
+        font-size: 15px;
+        line-height: 1.1;
+    }
+    .meet .meet-about p span{
+        display: none;
+    }
+    .meet .meet-about .user span{
+        font-size: 13px;
+    }
+    .meet .meet-about .all-customers{
+        margin: 20px 0;
+    }
+    .meet .meet-about .all-customers .box button{
+        gap: 7px;
+        font-size: 15px;
+    }
+    .meet .meet-about .all-customers .box button:hover{
+        transform: scale(1.1);
+        gap: 15px;
+    }
+    .meet .meet-about .all-customers .box button img{
+        width: 15px;
+        transition: all 0.5s;
+    }
+    .meet .meet-about .all-customers .box img{
+        cursor: pointer;
+        width: 30px;
+        transition: all 0.5s;
+    }
+    .meet .meet-about .all-customers .box:nth-child(3),
+    .meet .meet-about .all-customers .box:nth-child(4),
+    .meet .meet-about .all-customers .box:nth-child(5){
+        display: none;
+    }
+    .meet .meet-about .all-customers .box img:hover{
+        transform: scale(1.2);
+    }
+}
+
+@media(max-width:449px){
+    .meet{
+        flex-direction: column;
+        gap: 10px;
+    }
+    .meet .meet-about p{
+        text-align: center;
+    }
+    .meet .meet-about .user{
+        /* width:250px; */
+        /* margin: 10px auto; */
+    }
+}
